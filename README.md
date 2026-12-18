@@ -54,10 +54,10 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-reqwest-builder = "0.2.0"
+reqwest-builder = "0.3"
 
 # Optional: For automatic trait implementation
-reqwest-builder = { version = "0.2.0", features = ["derive"] }
+reqwest-builder = { version = "0.3", features = ["derive"] }
 ```
 
 ## Derive Macro (Recommended)
